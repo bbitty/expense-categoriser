@@ -11,7 +11,7 @@ from categoriser.feedback import collect_corrections, add_corrections
 # Main
 
 def main():
-    print("\nEXPENSE CATEGORISER")
+    print("\n=== EXPENSE CATEGORISER ===")
     print("-------------------")
     print("1. Categorise Transactions")
     print("2. Process Reviewed Transactions")
