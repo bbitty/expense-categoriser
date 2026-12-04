@@ -2,7 +2,7 @@
 
 ## Overview 
 
-Expense Categoriser is a machine-learning application that categorises expenses into four categories: **Groceries, Transport, Entertainment, and Dining**
+Expense Categoriser is a machine-learning application that categorises expenses into four categories: **Groceries, Transport, Entertainment, and Dining**.
 
 The model analyses transaction descriptions and predicts the most likely category, along with a confidence score. When the model's confidence is below a certain threshold, the transaction is flagged as **Needs Review**, allowing a human to review and correct the prediction. 
 
