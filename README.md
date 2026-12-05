@@ -109,8 +109,50 @@ expense-categoriser/
 - **`data/transactions.xlsx`** — Labelled transaction data used to train the model.
 - **`models/categoriser_model.pkl`** — Saved trained model.
 - **`tests/`** — Automated tests for core feedback and prediction behaviour.
-## Installation  
+## Installation
 
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/bbitty/expense-categoriser.git
+cd expense-categoriser
+```
+
+### 2. Create a virtual environment
+
+Creating a virtual environment keeps this project's Python packages isolated from other projects on your computer.
+
+```bash
+python -m venv .venv
+```
+
+### 3. Activate the virtual environment
+
+**Windows (PowerShell):**
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+**macOS/Linux:**
+
+```bash
+source .venv/bin/activate
+```
+
+### 4. Install the dependencies
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### 5. Run the application
+
+```bash
+python main.py
+```
+
+The Expense Categoriser menu should now appear in the terminal.
 ## Usage
 
 Run the application from the project directory:
