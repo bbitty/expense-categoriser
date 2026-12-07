@@ -123,7 +123,7 @@ cd expense-categoriser
 Creating a virtual environment keeps this project's Python packages isolated from other projects on your computer.
 
 ```bash
-python -m venv .venv
+py -m venv .venv
 ```
 
 ### 3. Activate the virtual environment
