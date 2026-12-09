@@ -25,6 +25,36 @@ One of the biggest lessons I learnt was that machine-learning models can sometim
 - Exports categorised transactions to a new Excel file. 
 - Validates input files and provides user-friendly error messages for invalid data.
 - Includes automated tests for core prediction and feedback behaviour. 
+
+## Screenshots 
+
+**Categorising Transactions**
+
+The command-line interface allows users to categorise an Excel file containing transaction descriptions. 
+The user selects **Categorise Transactions**, provides the input file, and chooses a name for the generated output file. 
+
+![categorisation demo.png](assets/categorisation%20demo.png)
+
+
+**Categorised Output**
+
+The application exports the categorised transactions to Excel with the model's predicted category, confidence scores, and review status. 
+Predictions below the confidence threshold are marked as **Needs Review**, allowing them to be checked and corrected by a human. 
+
+![categorised outputs.png](assets/categorised%20outputs.png)
+
+**Note:** *This example uses labelled demonstration data, so the existing CATEGORY column is shown alongside PREDICTED_CATEGORY for comparison.*
+*The relatively low confidence scores also demonstrate why the application uses human review rather than automatically trusting every prediction.*
+
+**Automated Tests**
+
+The project uses automated tests using **pytest** to verify core predictions and human-feedback behaviour. 
+
+The expected test result is:
+
+![test passing.png](assets/test%20passing.png)
+
+
 ## How it works 
 1. **Import Transactions**
 
